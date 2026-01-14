@@ -1,0 +1,15 @@
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "accelerator-sim"
+version = "0.1.0"
+description = "Cycle-accurate ML accelerator simulator"
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.maturin]
+# Use PyO3 for building Python extension module from Rust
+python-source = "python"
+module-name = "accelerator_sim._core"
